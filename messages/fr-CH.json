@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "Companion AI — Votre compagne virtuelle",
+    "description": "Chattez avec des compagnes virtuelles dotées d'intelligence artificielle. Personnalités uniques, photos réalistes et conversations sans limites. Disponible 24h/24."
+  },
+  "nav": {
+    "explore": "Explorer",
+    "companions": "Compagnes",
+    "anime": "Anime",
+    "chat": "Chat",
+    "gallery": "Galerie",
+    "albums": "Albums",
+    "myAI": "Mes IA",
+    "tokens": "Acheter des crédits",
+    "subscription": "Abonnement",
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "createCharacter": "Créer un personnage"
+  },
+  "hero": {
+    "title": "Découvrez vos",
+    "titleAccent": "compagnes virtuelles",
+    "titleEnd": "",
+    "subtitle": "Chattez avec des compagnes virtuelles dotées d'intelligence artificielle. Personnalités uniques, photos réalistes et conversations sans limites. Disponible 24h/24.",
+    "cta": "Commencer gratuitement"
+  },
+  "catalog": {
+    "title": "COMPAGNES VIRTUELLES IA",
+    "all": "Toutes",
+    "caucasian": "Caucasienne",
+    "latina": "Latina",
+    "african": "Africaine",
+    "arab": "Arabe",
+    "asian": "Asiatique",
+    "blonde": "Blonde",
+    "brunette": "Brune",
+    "redhead": "Rousse",
+    "featured": "Populaire",
+    "chatNow": "Chatter maintenant",
+    "viewProfile": "Voir le profil",
+    "online": "En ligne",
+    "yearsOld": "ans"
+  },
+  "pricing": {
+    "title": "Tout débloquer",
+    "titleAccent": "Passez Premium",
+    "subtitle": "Messages illimités, photos non censurées et 100 crédits chaque mois. À partir de CHF 3.89/mois. Sans limites.",
+    "bestOption": "MEILLEURE OPTION",
+    "discount": "de réduction",
+    "perMonth": "/mois",
+    "months": "mois",
+    "month": "mois",
+    "payWith": "Payer avec",
+    "noHiddenFees": "Aucun frais caché",
+    "securePayment": "Paiement sécurisé",
+    "encrypted": "Conversations entièrement cryptées",
+    "benefits": {
+      "unlimitedMessages": "Messages texte illimités",
+      "createAI": "Créez vos propres compagnes IA sans restrictions",
+      "uncensoredPhotos": "Générer des photos non censurées",
+      "outfits": "Des centaines de tenues et poses personnalisées",
+      "freeCredits": "100 crédits GRATUITS chaque mois",
+      "memory": "Mémoire et raisonnement avancé",
+      "chatHistory": "Historique de chat haute capacité",
+      "voiceMessages": "Messages vocaux",
+      "roleplay": "Expérience Roleplay",
+      "privateGallery": "Collection privée de photos de chaque personnage",
+      "newFeatures": "Accès aux nouvelles fonctionnalités",
+      "prioritySupport": "Support prioritaire"
+    }
+  },
+  "auth": {
+    "ageGateTitle": "Vérification d'âge",
+    "ageGateText": "Cette plateforme contient du contenu pour adultes. Confirmez que vous avez au moins 18 ans.",
+    "ageGateConfirm": "J'ai 18 ans ou plus",
+    "ageGateAcceptTerms": "J'accepte les conditions d'utilisation et la politique de confidentialité",
+    "ageGateDeny": "J'ai moins de 18 ans"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "next": "Suivant",
+    "credits": "Crédits"
+  }
+}

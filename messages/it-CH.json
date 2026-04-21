@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "Companion AI — La tua compagna virtuale",
+    "description": "Chatta con compagne virtuali dotate di intelligenza artificiale. Personalità uniche, foto realistiche e conversazioni senza limiti. Disponibile 24/7."
+  },
+  "nav": {
+    "explore": "Esplora",
+    "companions": "Compagne",
+    "anime": "Anime",
+    "chat": "Chat",
+    "gallery": "Galleria",
+    "albums": "Album",
+    "myAI": "Le mie IA",
+    "tokens": "Acquista crediti",
+    "subscription": "Abbonamento",
+    "login": "Accedi",
+    "register": "Crea account",
+    "createCharacter": "Crea personaggio"
+  },
+  "hero": {
+    "title": "Scopri le tue",
+    "titleAccent": "compagne virtuali",
+    "titleEnd": "",
+    "subtitle": "Chatta con compagne virtuali dotate di intelligenza artificiale. Personalità uniche, foto realistiche e conversazioni senza limiti. Disponibile 24/7.",
+    "cta": "Inizia gratis"
+  },
+  "catalog": {
+    "title": "COMPAGNE VIRTUALI IA",
+    "all": "Tutte",
+    "caucasian": "Caucasica",
+    "latina": "Latina",
+    "african": "Africana",
+    "arab": "Araba",
+    "asian": "Asiatica",
+    "blonde": "Bionda",
+    "brunette": "Bruna",
+    "redhead": "Rossa",
+    "featured": "Popolare",
+    "chatNow": "Chatta ora",
+    "viewProfile": "Vedi profilo",
+    "online": "Online",
+    "yearsOld": "anni"
+  },
+  "pricing": {
+    "title": "Sblocca tutto",
+    "titleAccent": "Diventa Premium",
+    "subtitle": "Messaggi illimitati, foto senza censura e 100 crediti ogni mese. A partire da CHF 3.89/mese. Senza limiti.",
+    "bestOption": "MIGLIORE OPZIONE",
+    "discount": "di sconto",
+    "perMonth": "/mese",
+    "months": "mesi",
+    "month": "mese",
+    "payWith": "Paga con",
+    "noHiddenFees": "Nessun costo nascosto",
+    "securePayment": "Pagamento sicuro",
+    "encrypted": "Conversazioni completamente crittografate",
+    "benefits": {
+      "unlimitedMessages": "Messaggi di testo illimitati",
+      "createAI": "Crea le tue compagne IA senza restrizioni",
+      "uncensoredPhotos": "Genera foto senza censura",
+      "outfits": "Centinaia di outfit e pose personalizzate",
+      "freeCredits": "100 crediti GRATIS ogni mese",
+      "memory": "Memoria e ragionamento avanzato",
+      "chatHistory": "Cronologia chat ad alta capacità",
+      "voiceMessages": "Messaggi vocali",
+      "roleplay": "Esperienza Roleplay",
+      "privateGallery": "Collezione privata di foto di ogni personaggio",
+      "newFeatures": "Accesso alle nuove funzionalità",
+      "prioritySupport": "Supporto prioritario"
+    }
+  },
+  "auth": {
+    "ageGateTitle": "Verifica dell'età",
+    "ageGateText": "Questa piattaforma contiene contenuti per adulti. Conferma di avere almeno 18 anni.",
+    "ageGateConfirm": "Ho 18 anni o più",
+    "ageGateAcceptTerms": "Accetto i termini di utilizzo e l'informativa sulla privacy",
+    "ageGateDeny": "Ho meno di 18 anni"
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Errore",
+    "retry": "Riprova",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "delete": "Elimina",
+    "confirm": "Conferma",
+    "back": "Indietro",
+    "next": "Avanti",
+    "credits": "Crediti"
+  }
+}

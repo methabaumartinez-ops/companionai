@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "title": "Companion AI — Deine virtuelle Begleiterin",
+    "description": "Chatte mit virtuellen Begleiterinnen mit künstlicher Intelligenz. Einzigartige Persönlichkeiten, realistische Fotos und grenzlose Gespräche. Rund um die Uhr verfügbar."
+  },
+  "nav": {
+    "explore": "Entdecken",
+    "companions": "Begleiterinnen",
+    "anime": "Anime",
+    "chat": "Chat",
+    "gallery": "Galerie",
+    "albums": "Alben",
+    "myAI": "Meine KI",
+    "tokens": "Credits kaufen",
+    "subscription": "Abonnement",
+    "login": "Anmelden",
+    "register": "Konto erstellen",
+    "createCharacter": "Figur erstellen"
+  },
+  "hero": {
+    "title": "Lerne deine",
+    "titleAccent": "virtuellen Begleiterinnen",
+    "titleEnd": "kennen",
+    "subtitle": "Chatte mit virtuellen Begleiterinnen mit künstlicher Intelligenz. Einzigartige Persönlichkeiten, realistische Fotos und grenzlose Gespräche. Rund um die Uhr verfügbar.",
+    "cta": "Kostenlos starten"
+  },
+  "catalog": {
+    "title": "VIRTUELLE KI-BEGLEITERINNEN",
+    "all": "Alle",
+    "caucasian": "Kaukasisch",
+    "latina": "Latina",
+    "african": "Afrikanisch",
+    "arab": "Arabisch",
+    "asian": "Asiatisch",
+    "blonde": "Blond",
+    "brunette": "Brünett",
+    "redhead": "Rothaarig",
+    "featured": "Beliebt",
+    "chatNow": "Jetzt chatten",
+    "viewProfile": "Profil ansehen",
+    "online": "Online",
+    "yearsOld": "Jahre"
+  },
+  "pricing": {
+    "title": "Alles freischalten",
+    "titleAccent": "Premium werden",
+    "subtitle": "Unbegrenzte Nachrichten, unzensierte Fotos und 100 Credits jeden Monat. Ab CHF 3.89/Monat. Ohne Grenzen.",
+    "bestOption": "BESTE OPTION",
+    "discount": "Rabatt",
+    "perMonth": "/Monat",
+    "months": "Monate",
+    "month": "Monat",
+    "payWith": "Bezahlen mit",
+    "noHiddenFees": "Keine versteckten Gebühren",
+    "securePayment": "Sichere Zahlung",
+    "encrypted": "Vollständig verschlüsselte Gespräche",
+    "benefits": {
+      "unlimitedMessages": "Unbegrenzte Textnachrichten",
+      "createAI": "Erstelle eigene KI-Begleiterinnen ohne Einschränkungen",
+      "uncensoredPhotos": "Unzensierte Fotos generieren",
+      "outfits": "Hunderte von Outfits und personalisierten Posen",
+      "freeCredits": "100 GRATIS Credits jeden Monat",
+      "memory": "Erweitertes Gedächtnis und Denkfähigkeit",
+      "chatHistory": "Chat-Verlauf mit höherer Kapazität",
+      "voiceMessages": "Sprachnachrichten",
+      "roleplay": "Rollenspiel-Erfahrung",
+      "privateGallery": "Private Fotosammlung jeder Figur",
+      "newFeatures": "Zugang zu neuen Funktionen",
+      "prioritySupport": "Prioritäts-Support"
+    }
+  },
+  "auth": {
+    "ageGateTitle": "Altersverifikation",
+    "ageGateText": "Diese Plattform enthält Inhalte für Erwachsene. Bestätige, dass du mindestens 18 Jahre alt bist.",
+    "ageGateConfirm": "Ich bin 18 oder älter",
+    "ageGateAcceptTerms": "Ich akzeptiere die Nutzungsbedingungen und Datenschutzrichtlinie",
+    "ageGateDeny": "Ich bin unter 18"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "retry": "Erneut versuchen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "confirm": "Bestätigen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "credits": "Credits"
+  }
+}
